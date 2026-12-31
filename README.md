@@ -11,6 +11,10 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?&label=Profile%20views&color=0e75b6&style=flat" 
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app//></a> </p>
+<!-- Animated visitor counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akshanshetty0099&color=2196F3&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Count" />
+</p>
 
 
 <h3 align="left">Social Media:</h3 colour="white">
